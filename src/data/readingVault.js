@@ -671,3 +671,367 @@ Dziś gatunek ten wychodzi poza Polskę — polskie teksty pojawiają się w eur
     ]
   }
 ];
+
+READING_VAULT.push(...[
+  {
+    "id": "deep-reading-6",
+    "category": "Housing",
+    "difficulty": 1,
+    "readTime": 1,
+    "title": "Housing — krótki tekst",
+    "icon": "[icon:book]",
+    "hook": "Read a practical everyday text and find the key detail.",
+    "grammarNote": "Nie ma w cenie means not included.",
+    "culturalNote": "This is an original fictional practice text, not an actual notice.",
+    "text": "Ogłoszenie: Do wynajęcia jasny pokój w mieszkaniu trzypokojowym. Kuchnia i łazienka są wspólne. W cenie najmu nie ma opłat za prąd.",
+    "questions": [
+      {
+        "id": "deep-reading-6-q1",
+        "q": "Co wynika z ogłoszenia?",
+        "options": [
+          "Za prąd płaci się osobno",
+          "Pokój ma własną kuchnię",
+          "Mieszkanie ma tylko jeden pokój"
+        ],
+        "correct": "Za prąd płaci się osobno",
+        "explanation": "Nie ma w cenie means not included."
+      }
+    ],
+    "glossary": {}
+  },
+  {
+    "id": "deep-reading-7",
+    "category": "Services",
+    "difficulty": 1,
+    "readTime": 1,
+    "title": "Services — krótki tekst",
+    "icon": "[icon:book]",
+    "hook": "Read a practical everyday text and find the key detail.",
+    "grammarNote": "The shop explicitly gives Tuesday as dispatch day.",
+    "culturalNote": "This is an original fictional practice text, not an actual notice.",
+    "text": "Szanowni Klienci, z powodu inwentaryzacji sklep będzie zamknięty w poniedziałek. Zamówienia internetowe złożone tego dnia wyślemy we wtorek.",
+    "questions": [
+      {
+        "id": "deep-reading-7-q1",
+        "q": "Kiedy zostaną wysłane poniedziałkowe zamówienia?",
+        "options": [
+          "W poniedziałek",
+          "We wtorek",
+          "W środę"
+        ],
+        "correct": "We wtorek",
+        "explanation": "The shop explicitly gives Tuesday as dispatch day."
+      }
+    ],
+    "glossary": {}
+  },
+  {
+    "id": "deep-reading-8",
+    "category": "Culture",
+    "difficulty": 1,
+    "readTime": 1,
+    "title": "Culture — krótki tekst",
+    "icon": "[icon:book]",
+    "hook": "Read a practical everyday text and find the key detail.",
+    "grammarNote": "Ale contrasts the positive and negative details.",
+    "culturalNote": "This is an original fictional practice text, not an actual notice.",
+    "text": "Kupiłam bilet na koncert, choć nie znałam zespołu. Muzyka bardzo mi się spodobała, ale sala była za mała i trudno było znaleźć miejsce.",
+    "questions": [
+      {
+        "id": "deep-reading-8-q1",
+        "q": "Jak autorka ocenia koncert?",
+        "options": [
+          "Nie podobała jej się muzyka",
+          "Nie poszła na koncert",
+          "Podobała jej się muzyka, ale nie warunki"
+        ],
+        "correct": "Podobała jej się muzyka, ale nie warunki",
+        "explanation": "Ale contrasts the positive and negative details."
+      }
+    ],
+    "glossary": {}
+  },
+  {
+    "id": "deep-reading-9",
+    "category": "Education",
+    "difficulty": 1,
+    "readTime": 1,
+    "title": "Education — krótki tekst",
+    "icon": "[icon:book]",
+    "hook": "Read a practical everyday text and find the key detail.",
+    "grammarNote": "Dopiero po means only after.",
+    "culturalNote": "This is an original fictional practice text, not an actual notice.",
+    "text": "Osoby zainteresowane kursem powinny przesłać formularz do 10 maja. Opłatę należy wnieść dopiero po otrzymaniu potwierdzenia przyjęcia.",
+    "questions": [
+      {
+        "id": "deep-reading-9-q1",
+        "q": "Kiedy należy zapłacić?",
+        "options": [
+          "Po potwierdzeniu przyjęcia",
+          "Przed wysłaniem formularza",
+          "Zawsze 10 maja"
+        ],
+        "correct": "Po potwierdzeniu przyjęcia",
+        "explanation": "Dopiero po means only after."
+      }
+    ],
+    "glossary": {}
+  },
+  {
+    "id": "deep-reading-10",
+    "category": "Work",
+    "difficulty": 1,
+    "readTime": 1,
+    "title": "Work — krótki tekst",
+    "icon": "[icon:book]",
+    "hook": "Read a practical everyday text and find the key detail.",
+    "grammarNote": "Mile widziane means welcome, not mandatory.",
+    "culturalNote": "This is an original fictional practice text, not an actual notice.",
+    "text": "Firma szuka pracownika do obsługi klientów. Doświadczenie jest mile widziane, ale nie jest konieczne. Zapewniamy szkolenie w pierwszym tygodniu pracy.",
+    "questions": [
+      {
+        "id": "deep-reading-10-q1",
+        "q": "Czy trzeba mieć doświadczenie?",
+        "options": [
+          "Tak, co najmniej rok",
+          "Nie, firma oferuje szkolenie",
+          "Tak, szkolenie jest płatne"
+        ],
+        "correct": "Nie, firma oferuje szkolenie",
+        "explanation": "Mile widziane means welcome, not mandatory."
+      }
+    ],
+    "glossary": {}
+  },
+  {
+    "id": "deep-reading-11",
+    "category": "Relationships",
+    "difficulty": 1,
+    "readTime": 1,
+    "title": "Relationships — krótki tekst",
+    "icon": "[icon:book]",
+    "hook": "Read a practical everyday text and find the key detail.",
+    "grammarNote": "Godzinę później means one hour later.",
+    "culturalNote": "This is an original fictional practice text, not an actual notice.",
+    "text": "Cześć, Olu! Nie zdążę na nasze spotkanie o piątej, bo muszę odebrać dziecko z przedszkola. Czy możemy spotkać się godzinę później w tej samej kawiarni?",
+    "questions": [
+      {
+        "id": "deep-reading-11-q1",
+        "q": "Co proponuje nadawca?",
+        "options": [
+          "Zmienić kawiarnię",
+          "Odwołać spotkanie",
+          "Spotkać się o szóstej"
+        ],
+        "correct": "Spotkać się o szóstej",
+        "explanation": "Godzinę później means one hour later."
+      }
+    ],
+    "glossary": {}
+  }
+]);
+
+READING_VAULT.push(...[
+  {
+    "id": "phase2-reading-0",
+    "category": "Życie codzienne",
+    "difficulty": 2,
+    "readTime": 3,
+    "title": "Biblioteka po remoncie",
+    "icon": "[icon:book]",
+    "hook": "Przeczytaj tekst i znajdź jego główną myśl oraz szczegóły.",
+    "grammarNote": "Zwróć uwagę na związki między zdaniami i wyrażenia czasu.",
+    "culturalNote": "Original fictional B1 practice text.",
+    "text": "Biblioteka osiedlowa przez trzy tygodnie była zamknięta z powodu remontu. Od poniedziałku czytelnicy mogą znów wypożyczać książki, ale czytelnia będzie dostępna dopiero w następnym miesiącu. Wprowadzono też możliwość zwrotu książek przez specjalną skrzynkę przed wejściem. Dzięki temu osoby pracujące do późna nie muszą się spieszyć przed zamknięciem biblioteki. Dyrektorka zapowiada, że w soboty będą organizowane spotkania dla dzieci.",
+    "questions": [
+      {
+        "id": "phase2-comprehension-0-0-read",
+        "q": "Co można już robić?",
+        "options": [
+          "Wypożyczać książki",
+          "Korzystać z czytelni",
+          "Uczestniczyć codziennie w spotkaniach"
+        ],
+        "correct": "Wypożyczać książki",
+        "explanation": "Czytelnia otworzy się później."
+      },
+      {
+        "id": "phase2-comprehension-0-1-read",
+        "q": "Komu szczególnie pomoże skrzynka?",
+        "options": [
+          "Tylko dzieciom",
+          "Pracownikom remontu",
+          "Osobom pracującym do późna"
+        ],
+        "correct": "Osobom pracującym do późna",
+        "explanation": "Zwrot nie zależy od godzin otwarcia."
+      }
+    ],
+    "glossary": {
+      "czytelnia": "reading room",
+      "zwrot": "return"
+    }
+  },
+  {
+    "id": "phase2-reading-2",
+    "category": "Życie codzienne",
+    "difficulty": 2,
+    "readTime": 3,
+    "title": "Sąsiedzka inicjatywa",
+    "icon": "[icon:book]",
+    "hook": "Przeczytaj tekst i znajdź jego główną myśl oraz szczegóły.",
+    "grammarNote": "Zwróć uwagę na związki między zdaniami i wyrażenia czasu.",
+    "culturalNote": "Original fictional B1 practice text.",
+    "text": "Mieszkańcy jednego bloku zauważyli, że wiele osób wyrzuca sprawne przedmioty podczas przeprowadzek. Postanowili urządzić w piwnicy miejsce, gdzie można zostawić książki, naczynia i drobne sprzęty. Każdy może coś zabrać bez opłaty. Nie wolno jednak zostawiać zepsutych urządzeń ani żywności. Początkowo pomysł popierało niewiele osób, ale po miesiącu półki były pełne. Teraz mieszkańcy planują podobną akcję na sąsiednim osiedlu.",
+    "questions": [
+      {
+        "id": "phase2-comprehension-2-0-read",
+        "q": "Jaki jest cel inicjatywy?",
+        "options": [
+          "Zbieranie żywności",
+          "Ponowne wykorzystanie rzeczy",
+          "Sprzedaż nowych urządzeń"
+        ],
+        "correct": "Ponowne wykorzystanie rzeczy",
+        "explanation": "Przedmioty są dostępne bez opłaty."
+      },
+      {
+        "id": "phase2-comprehension-2-1-read",
+        "q": "Jak zmieniło się zainteresowanie?",
+        "options": [
+          "Wzrosło",
+          "Zmalało",
+          "Nie zmieniło się"
+        ],
+        "correct": "Wzrosło",
+        "explanation": "Po miesiącu półki były pełne."
+      }
+    ],
+    "glossary": {
+      "sprawne": "functioning",
+      "półki": "shelves"
+    }
+  },
+  {
+    "id": "phase2-reading-4",
+    "category": "Życie codzienne",
+    "difficulty": 2,
+    "readTime": 3,
+    "title": "Kurs gotowania",
+    "icon": "[icon:book]",
+    "hook": "Przeczytaj tekst i znajdź jego główną myśl oraz szczegóły.",
+    "grammarNote": "Zwróć uwagę na związki między zdaniami i wyrażenia czasu.",
+    "culturalNote": "Original fictional B1 practice text.",
+    "text": "Dom kultury zaprasza na czterotygodniowy kurs gotowania dla dorosłych. Zajęcia odbywają się we wtorki wieczorem. Organizator zapewnia składniki i sprzęt, dlatego uczestnicy nie muszą niczego przynosić poza fartuchem. Kurs jest przeznaczony także dla osób, które nigdy wcześniej nie gotowały. Liczba miejsc jest ograniczona. Rezygnacja do tygodnia przed rozpoczęciem kursu pozwala odzyskać całą opłatę.",
+    "questions": [
+      {
+        "id": "phase2-comprehension-4-0-read",
+        "q": "Dla kogo jest kurs?",
+        "options": [
+          "Tylko dla kucharzy",
+          "Wyłącznie dla dzieci",
+          "Także dla początkujących"
+        ],
+        "correct": "Także dla początkujących",
+        "explanation": "Nie trzeba mieć doświadczenia."
+      },
+      {
+        "id": "phase2-comprehension-4-1-read",
+        "q": "Co należy przynieść?",
+        "options": [
+          "Własny garnek",
+          "Fartuch",
+          "Wszystkie składniki"
+        ],
+        "correct": "Fartuch",
+        "explanation": "Sprzęt i składniki zapewnia organizator."
+      }
+    ],
+    "glossary": {
+      "fartuch": "apron",
+      "rezygnacja": "cancellation"
+    }
+  },
+  {
+    "id": "phase2-reading-6",
+    "category": "Życie codzienne",
+    "difficulty": 2,
+    "readTime": 3,
+    "title": "Praca z domu",
+    "icon": "[icon:book]",
+    "hook": "Przeczytaj tekst i znajdź jego główną myśl oraz szczegóły.",
+    "grammarNote": "Zwróć uwagę na związki między zdaniami i wyrażenia czasu.",
+    "culturalNote": "Original fictional B1 practice text.",
+    "text": "Kiedy firma wprowadziła możliwość pracy z domu, Marta była zachwycona. Nie musiała codziennie dojeżdżać do biura i miała więcej czasu na śniadanie z rodziną. Po kilku tygodniach zauważyła jednak, że trudno jej oddzielić pracę od odpoczynku. Często odpowiadała na wiadomości wieczorem. Ustaliła więc stałe godziny pracy i zaczęła dwa razy w tygodniu przychodzić do biura. Teraz uważa, że takie rozwiązanie najlepiej jej odpowiada.",
+    "questions": [
+      {
+        "id": "phase2-comprehension-6-0-read",
+        "q": "Jaki problem zauważyła Marta?",
+        "options": [
+          "Trudno było oddzielić pracę od odpoczynku",
+          "Nie miała internetu",
+          "Nie mogła dojechać do biura"
+        ],
+        "correct": "Trudno było oddzielić pracę od odpoczynku",
+        "explanation": "Odpowiadała na wiadomości wieczorem."
+      },
+      {
+        "id": "phase2-comprehension-6-1-read",
+        "q": "Jak rozwiązała problem?",
+        "options": [
+          "Zrezygnowała z pracy",
+          "Pracuje tylko wieczorami",
+          "Połączyła pracę w domu z pracą w biurze"
+        ],
+        "correct": "Połączyła pracę w domu z pracą w biurze",
+        "explanation": "Ustaliła godziny i wraca do biura dwa razy w tygodniu."
+      }
+    ],
+    "glossary": {
+      "oddzielić": "separate",
+      "rozwiązanie": "solution"
+    }
+  },
+  {
+    "id": "phase2-reading-8",
+    "category": "Życie codzienne",
+    "difficulty": 2,
+    "readTime": 3,
+    "title": "Naprawa zamiast zakupu",
+    "icon": "[icon:book]",
+    "hook": "Przeczytaj tekst i znajdź jego główną myśl oraz szczegóły.",
+    "grammarNote": "Zwróć uwagę na związki między zdaniami i wyrażenia czasu.",
+    "culturalNote": "Original fictional B1 practice text.",
+    "text": "W sobotę w centrum dzielnicy odbyło się spotkanie, podczas którego wolontariusze pomagali naprawiać drobne przedmioty. Jedni przynieśli lampy, inni rowery i ubrania. Nie wszystkie rzeczy udało się naprawić, ale uczestnicy nauczyli się rozpoznawać proste usterki. Organizatorzy podkreślają, że nie prowadzą profesjonalnego serwisu. Chcą przede wszystkim zachęcić ludzi do zastanowienia się, zanim wyrzucą rzecz, która jeszcze może się przydać.",
+    "questions": [
+      {
+        "id": "phase2-comprehension-8-0-read",
+        "q": "Co było głównym celem spotkania?",
+        "options": [
+          "Otwarcie profesjonalnego serwisu",
+          "Zachęcenie do naprawiania rzeczy",
+          "Sprzedaż rowerów"
+        ],
+        "correct": "Zachęcenie do naprawiania rzeczy",
+        "explanation": "Organizatorzy chcą zmienić nawyki."
+      },
+      {
+        "id": "phase2-comprehension-8-1-read",
+        "q": "Czy wszystkie rzeczy naprawiono?",
+        "options": [
+          "Nie",
+          "Tak",
+          "Nie wiadomo"
+        ],
+        "correct": "Nie",
+        "explanation": "Tekst mówi wprost, że nie wszystkie."
+      }
+    ],
+    "glossary": {
+      "wolontariusze": "volunteers",
+      "usterki": "faults"
+    }
+  }
+]);
+
+READING_VAULT.push(...[{"id": "final-text-0", "category": "Biblioteka", "difficulty": 2, "readTime": 2, "title": "Biblioteka — codzienne sprawy", "icon": "[icon:book]", "hook": "Read for meaning, not individual words.", "grammarNote": "Look for connectors and time expressions.", "culturalNote": "Original fictional practice text.", "text": "Biblioteka osiedlowa wprowadza od stycznia nowe godziny pracy. W tygodniu będzie otwarta do dziewiętnastej, a w soboty do czternastej. Czytelnicy, którzy nie zdążą oddać książek, mogą skorzystać ze skrzynki przy wejściu. Nie wolno jednak zostawiać w niej płyt ani gier.", "questions": [{"id": "final-text-0-q", "q": "Co można oddać do skrzynki?", "options": ["Książki", "Płyty", "Gry"], "correct": "Książki", "explanation": "Skrzynka jest przeznaczona na książki."}], "glossary": {}}, {"id": "final-text-1", "category": "Kurs", "difficulty": 2, "readTime": 2, "title": "Kurs — codzienne sprawy", "icon": "[icon:book]", "hook": "Read for meaning, not individual words.", "grammarNote": "Look for connectors and time expressions.", "culturalNote": "Original fictional practice text.", "text": "Zapisałam się na kurs fotografii, ponieważ chciałam lepiej robić zdjęcia podczas podróży. Początkowo zajęcia miały odbywać się w plenerze, ale ze względu na pogodę pierwsze spotkanie przeniesiono do pracowni. Prowadzący poprosił nas o zabranie własnych aparatów. Nie trzeba kupować nowego sprzętu.", "questions": [{"id": "final-text-1-q", "q": "Dlaczego zmieniono miejsce pierwszego spotkania?", "options": ["Z powodu awarii aparatów", "Z powodu braku uczestników", "Z powodu pogody"], "correct": "Z powodu pogody", "explanation": "Ze względu na pogodę oznacza z powodu pogody."}], "glossary": {}}, {"id": "final-text-2", "category": "Sąsiedzi", "difficulty": 2, "readTime": 2, "title": "Sąsiedzi — codzienne sprawy", "icon": "[icon:book]", "hook": "Read for meaning, not individual words.", "grammarNote": "Look for connectors and time expressions.", "culturalNote": "Original fictional practice text.", "text": "W naszej kamienicy zorganizowaliśmy wymianę rzeczy. Każdy mógł przynieść ubrania, książki lub zabawki, których już nie potrzebował. Nie pobieraliśmy żadnych opłat. Rzeczy, które zostały po spotkaniu, przekazaliśmy organizacji pomagającej rodzinom. Chcemy powtórzyć akcję wiosną.", "questions": [{"id": "final-text-2-q", "q": "Co zrobiono z pozostałymi rzeczami?", "options": ["Wyrzucono je", "Przekazano je organizacji", "Sprzedano je"], "correct": "Przekazano je organizacji", "explanation": "Przekazano je organizacji pomagającej rodzinom."}], "glossary": {}}, {"id": "final-text-3", "category": "Praca", "difficulty": 2, "readTime": 2, "title": "Praca — codzienne sprawy", "icon": "[icon:book]", "hook": "Read for meaning, not individual words.", "grammarNote": "Look for connectors and time expressions.", "culturalNote": "Original fictional practice text.", "text": "Kierownik poinformował zespół, że piątkowe zebranie odbędzie się przez internet. Osoby pracujące w biurze mogą skorzystać z sali konferencyjnej, ale nie muszą tam przychodzić. Przed spotkaniem należy przeczytać raport, który został wysłany pocztą elektroniczną. Na pytania będzie czas po prezentacji.", "questions": [{"id": "final-text-3-q", "q": "Co należy zrobić przed zebraniem?", "options": ["Przeczytać raport", "Przyjść do sali", "Przygotować prezentację"], "correct": "Przeczytać raport", "explanation": "Raport należy przeczytać przed spotkaniem."}], "glossary": {}}, {"id": "final-text-4", "category": "Podróż", "difficulty": 2, "readTime": 2, "title": "Podróż — codzienne sprawy", "icon": "[icon:book]", "hook": "Read for meaning, not individual words.", "grammarNote": "Look for connectors and time expressions.", "culturalNote": "Original fictional practice text.", "text": "Mieliśmy spędzić weekend nad morzem, jednak w sobotę odwołano nasz pociąg. Zamiast czekać kilka godzin na kolejny, postanowiliśmy odwiedzić znajomych w pobliskim mieście. Wieczorem kupiliśmy bilety na niedzielę. Choć wyjazd był krótszy, wróciliśmy zadowoleni.", "questions": [{"id": "final-text-4-q", "q": "Jak podróżni spędzili sobotę?", "options": ["Czekali cały dzień na dworcu", "Pojechali nad morze rano", "Odwiedzili znajomych"], "correct": "Odwiedzili znajomych", "explanation": "Zamiast czekać, odwiedzili znajomych."}], "glossary": {}}, {"id": "final-text-5", "category": "Zdrowie", "difficulty": 2, "readTime": 2, "title": "Zdrowie — codzienne sprawy", "icon": "[icon:book]", "hook": "Read for meaning, not individual words.", "grammarNote": "Look for connectors and time expressions.", "culturalNote": "Original fictional practice text.", "text": "Przychodnia przypomina, że wyniki badań można odebrać osobiście lub sprawdzić przez internet. Pacjenci, którzy nie mają dostępu do konta, powinni zgłosić się do rejestracji z dokumentem tożsamości. Lekarz omówi wyniki podczas umówionej wizyty. Nie należy wysyłać dokumentów na prywatny adres pracownika.", "questions": [{"id": "final-text-5-q", "q": "Gdzie zgłosić się w razie braku dostępu do konta?", "options": ["Do apteki", "Do rejestracji", "Do laboratorium"], "correct": "Do rejestracji", "explanation": "Rejestracja pomaga w sprawie dostępu do konta."}], "glossary": {}}, {"id": "final-text-6", "category": "Kultura", "difficulty": 2, "readTime": 2, "title": "Kultura — codzienne sprawy", "icon": "[icon:book]", "hook": "Read for meaning, not individual words.", "grammarNote": "Look for connectors and time expressions.", "culturalNote": "Original fictional practice text.", "text": "Dom kultury zaprasza na wieczór filmowy. Wstęp jest bezpłatny, jednak liczba miejsc jest ograniczona. Rezerwacje przyjmujemy do czwartku przez telefon. Jeżeli ktoś zrezygnuje, jego miejsce otrzyma kolejna osoba z listy. Po filmie odbędzie się rozmowa z zaproszonym gościem.", "questions": [{"id": "final-text-6-q", "q": "Dlaczego trzeba zarezerwować miejsce?", "options": ["Liczba miejsc jest ograniczona", "Wstęp jest płatny", "Film jest dostępny tylko online"], "correct": "Liczba miejsc jest ograniczona", "explanation": "Bezpłatny wstęp nie oznacza nieograniczonej liczby miejsc."}], "glossary": {}}, {"id": "final-text-7", "category": "Zakupy", "difficulty": 2, "readTime": 2, "title": "Zakupy — codzienne sprawy", "icon": "[icon:book]", "hook": "Read for meaning, not individual words.", "grammarNote": "Look for connectors and time expressions.", "culturalNote": "Original fictional practice text.", "text": "Zamówiłem buty przez internet, ale okazały się za małe. Skontaktowałem się ze sklepem i dowiedziałem się, że mogę je odesłać. Większy rozmiar będzie dostępny dopiero za dwa tygodnie, więc zdecydowałem się na zwrot pieniędzy. Przesyłkę nadałem następnego dnia.", "questions": [{"id": "final-text-7-q", "q": "Dlaczego klient wybrał zwrot pieniędzy?", "options": ["Buty były uszkodzone", "Sklep odmówił przyjęcia przesyłki", "Nie chciał czekać na większy rozmiar"], "correct": "Nie chciał czekać na większy rozmiar", "explanation": "Większy rozmiar będzie dostępny dopiero za dwa tygodnie."}], "glossary": {}}]);

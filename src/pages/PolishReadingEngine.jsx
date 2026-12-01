@@ -3498,12 +3498,12 @@ function WordCard({
     onSpeak(text);
     setTimeout(() => setPronouncing(false), 1200);
   };
-  const exampleSentences = {
-    noun: ["To jest {word}.", "Widzę {word}.", "To piękny {word}."],
-    verb: ["Ja {word}.", "On {word} każdego dnia.", "My {word} razem."],
-    adjective: ["{word} jest piękny.", "To bardzo {word} miejsce.", "Jak {word}!"]
-  };
-  const examples = (exampleSentences[word.type] || exampleSentences.noun).map(s => s.replace("{word}", cleanWord(word.pl)));
+  const target = cleanWord(word.pl).toLocaleLowerCase("pl");
+  const examples = STORY_DATA.pages.flatMap(page => page.paragraphs.flatMap(paragraph => paragraph.match(/[^.!?]+[.!?]?/gu) || []))
+    .map(sentence => sentence.trim())
+    .filter(sentence => (sentence.toLocaleLowerCase("pl").match(/[\p{L}\p{M}]+/gu) || []).includes(target))
+    .slice(0, 3);
+  if (!examples.length) examples.push(`Słowo: „${cleanWord(word.pl)}”.`);
   return <div style={{
     position: "fixed",
     inset: 0,

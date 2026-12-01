@@ -7,10 +7,10 @@ const get=id=>html.match(new RegExp(`<script id="${id}"[^>]*>([\\s\\S]*?)<\\/scr
 const context=vm.createContext({});vm.runInContext(get('cloze-core'),context);const C=context.ClozeCore;
 const sentences=JSON.parse(get('starter-data')),hints=JSON.parse(get('grammar-hints')),topics=JSON.parse(get('sentence-topics'));
 const now=Date.UTC(2026,9,28,12),state=()=>C.fresh(sentences,now);
-test('standalone data has 60 valid sentences, five balanced topics, and grammar hints',()=>{
- assert.equal(C.validateSentences(sentences).length,60);assert.equal(new Set(sentences.map(s=>s.id)).size,60);
- for(const topic of ['daily','work','health','shopping','travel'])assert.equal(Object.values(topics).filter(t=>t===topic).length,12);
- for(const s of sentences){assert.ok(hints[s.id]);assert.equal(C.blankParts(s)[1].toLocaleLowerCase('pl'),s.targetWord.toLocaleLowerCase('pl'));}
+test('standalone data has at least 154 valid sentences, five original topics, and grammar hints',()=>{
+ assert.ok(sentences.length>=154);assert.equal(C.validateSentences(sentences).length,sentences.length);assert.equal(new Set(sentences.map(s=>s.id)).size,sentences.length);
+ for(const topic of ['daily','work','health','shopping','travel'])assert.ok(Object.values(topics).filter(t=>t===topic).length>=12);
+ for(const s of sentences){assert.ok(s.grammarHint||hints[s.id]);assert.ok(s.topic||topics[s.id]);assert.equal(C.blankParts(s)[1].toLocaleLowerCase('pl'),s.targetWord.toLocaleLowerCase('pl'));}
 });
 test('Fast Track introduces at most ten new sentences in rank order after due reviews',()=>{
  const s=state();const last=s.sentences.at(-1);s.cards[last.id]={level:2,introduced:true,due:now-1000};
@@ -48,7 +48,7 @@ test('free play does not alter review dates, XP, accuracy, or practice streak',(
 });
 test('backups round-trip progress and validation rejects malformed schedules and ambiguous imports',()=>{
  const s=state();s.session=C.createSession(s,now);const sentence=s.sentences.find(x=>x.id===s.session.queue[0]);C.answer(s,sentence.targetWord,'typing',now);
- const restored=C.validateBackup(JSON.stringify({kind:'lebw-cloze-backup',state:s}));assert.equal(restored.stats.xp,20);assert.equal(restored.sentences.length,60);assert.equal(restored.session,null);
+ const restored=C.validateBackup(JSON.stringify({kind:'lebw-cloze-backup',state:s}));assert.equal(restored.stats.xp,20);assert.deepEqual(JSON.parse(JSON.stringify(restored.sentences)),JSON.parse(JSON.stringify(s.sentences)));assert.equal(restored.session,null);
  const broken=JSON.parse(JSON.stringify(s));broken.cards[sentence.id].level=8;assert.throws(()=>C.validateBackup(broken));
  assert.throws(()=>C.validateSentences([{...sentences[0],targetWord:'missing'}]));assert.throws(()=>C.validateSentences([{...sentences[0],id:'__proto__'}]));assert.throws(()=>C.validateSentences([sentences[0],sentences[0]]));
 });

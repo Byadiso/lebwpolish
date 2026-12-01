@@ -13,6 +13,7 @@ const POLISH_CHARS = ["ą", "ć", "ę", "ł", "ń", "ó", "ś", "ź", "ż"];
 const TRENDING = ["gdyby", "ponieważ", "wcale", "przecież", "dopiero", "jakoś", "właśnie"];
 const LEVELS = ["Nowicjusz", "Uczeń", "Adept", "Mistrz", "Ekspert", "Legenda"];
 const PROMPTS = ["Opisz ten mem jednym zdaniem po polsku…", "Użyj słowa 'przecież' w komentarzu…", "Napisz, co czujesz — po polsku!", "Spróbuj użyć czasu przeszłego…", "Dodaj komentarz z pytaniem po polsku…"];
+PROMPTS.push("Opisz sytuację neutralnym językiem, bez slangu.","Wyjaśnij, dlaczego ten mem jest zabawny.","Napisz, co zrobiłbyś lub zrobiłabyś w tej sytuacji.","Porównaj sytuację z własnym doświadczeniem.","Użyj chociaż, aby pokazać kontrast.","Napisz uprzejmą wersję wypowiedzi bohatera.");
 const getLevel = (xp = 0) => {
   if (xp < 100) return 0;
   if (xp < 300) return 1;

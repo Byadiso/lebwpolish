@@ -1,7 +1,7 @@
 import PolishListen from '../../components/PolishListen';
 import IconText from "../../components/IconText";
 import React, { useState, useRef, useCallback } from 'react';
-import { SUBJECTS, VERBS, OBJECTS } from './data';
+import { SUBJECTS, VERBS, OBJECTS, VALID_SLOT_SENTENCES } from './data';
 function rand(arr) {
   return arr[Math.floor(Math.random() * arr.length)];
 }
@@ -133,9 +133,7 @@ export default function SlotScreen({
       ticks++;
       if (ticks >= maxTicks) {
         clearInterval(intervalRef.current);
-        const s = rand(SUBJECTS);
-        const v = rand(VERBS);
-        const o = rand(OBJECTS);
+        const [s, v, o] = rand(VALID_SLOT_SENTENCES);
         setCurrent({
           s,
           v,
