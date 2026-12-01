@@ -15,7 +15,7 @@ export default function B1UltimateMastery() {
     context: "Possession",
     prompt: "To jest samochód (mój, starszy brat).",
     target: "mojego starszego brata",
-    logic: "Possession always requires Genitive.",
+    logic: "A noun naming the possessor takes the genitive in this construction.",
     tutorTip: "Masculine personal Genitive: Adjectives -ego, Nouns -a."
   }, {
     context: "Negation",
@@ -27,19 +27,19 @@ export default function B1UltimateMastery() {
     context: "Profession",
     prompt: "Mój ojciec jest (emerytowany policjant).",
     target: "emerytowanym policjantem",
-    logic: "Identity/Role after 'być' = Instrumental.",
+    logic: "A noun naming a profession after być normally takes the instrumental.",
     tutorTip: "Masculine Instrumental: Adjectives -ym, Nouns -em."
   }, {
     context: "Quantity",
     prompt: "W tym biurze pracuje siedem (młoda kobieta).",
     target: "młodych kobiet",
-    logic: "Numbers 5+ trigger Genitive Plural.",
+    logic: "In this counting construction, siedem requires the genitive plural.",
     tutorTip: "Here: młode kobiety → młodych kobiet. Genitive plural noun endings vary; learn each pattern."
   }, {
     context: "Interests",
     prompt: "Interesuję się (nowoczesna architektura).",
     target: "nowoczesną architekturą",
-    logic: "Interests trigger Instrumental Case.",
+    logic: "Interesować się governs the instrumental case.",
     tutorTip: "Feminine Instrumental: Both end in -ą."
   }, {
     context: "Travel",
@@ -133,6 +133,261 @@ export default function B1UltimateMastery() {
     logic: "Depend on 'zależeć od' = Genitive.",
     tutorTip: "Exam tip: 'od' is one of the most used prepositions."
   }];
+  challenges.push(...[
+  {
+    "context": "dopełniacz",
+    "prompt": "Nie mam wolnego ___. (I have no free time.)",
+    "target": "czasu",
+    "logic": "After nie mam, use the genitive.",
+    "tutorTip": "Say the whole sentence: Nie mam wolnego czasu."
+  },
+  {
+    "context": "dopełniacz",
+    "prompt": "Szukam nowej ___. (I am looking for a new job.)",
+    "target": "pracy",
+    "logic": "Szukać takes the genitive.",
+    "tutorTip": "Say the whole sentence: Szukam nowej pracy."
+  },
+  {
+    "context": "dopełniacz",
+    "prompt": "Wracam z ___ o szóstej. (I return from work at six.)",
+    "target": "pracy",
+    "logic": "Z meaning from takes the genitive.",
+    "tutorTip": "Say the whole sentence: Wracam z pracy o szóstej."
+  },
+  {
+    "context": "dopełniacz",
+    "prompt": "Potrzebuję ważnego ___. (I need an important document.)",
+    "target": "dokumentu",
+    "logic": "Potrzebować takes the genitive.",
+    "tutorTip": "Say the whole sentence: Potrzebuję ważnego dokumentu."
+  },
+  {
+    "context": "dopełniacz",
+    "prompt": "Nie piję ___ wieczorem. (I do not drink coffee in the evening.)",
+    "target": "kawy",
+    "logic": "Negation changes this direct object to genitive.",
+    "tutorTip": "Say the whole sentence: Nie piję kawy wieczorem."
+  },
+  {
+    "context": "celownik",
+    "prompt": "Pomagam młodszemu ___. (I help my younger brother.)",
+    "target": "bratu",
+    "logic": "Pomagać takes the dative.",
+    "tutorTip": "Say the whole sentence: Pomagam młodszemu bratu."
+  },
+  {
+    "context": "celownik",
+    "prompt": "Dziękuję ___ za pomoc. (Thank you, madam, for your help.)",
+    "target": "pani",
+    "logic": "Dziękować takes the dative.",
+    "tutorTip": "Say the whole sentence: Dziękuję pani za pomoc."
+  },
+  {
+    "context": "celownik",
+    "prompt": "Przyglądam się nowemu ___. (I am looking closely at the new building.)",
+    "target": "budynkowi",
+    "logic": "Przyglądać się takes the dative.",
+    "tutorTip": "Say the whole sentence: Przyglądam się nowemu budynkowi."
+  },
+  {
+    "context": "celownik",
+    "prompt": "Dzięki ___ znalazłam pracę. (Thanks to my friend I found a job.)",
+    "target": "koleżance",
+    "logic": "Dzięki takes the dative.",
+    "tutorTip": "Say the whole sentence: Dzięki koleżance znalazłam pracę."
+  },
+  {
+    "context": "biernik",
+    "prompt": "Czytam ciekawą ___. (I am reading an interesting book.)",
+    "target": "książkę",
+    "logic": "Czytać takes an accusative object.",
+    "tutorTip": "Say the whole sentence: Czytam ciekawą książkę."
+  },
+  {
+    "context": "biernik",
+    "prompt": "Czekam na ___. (I am waiting for the bus.)",
+    "target": "autobus",
+    "logic": "Czekać na takes the accusative.",
+    "tutorTip": "Say the whole sentence: Czekam na autobus."
+  },
+  {
+    "context": "biernik",
+    "prompt": "Zaprosiłam dobrego ___. (I invited a good male friend.)",
+    "target": "kolegę",
+    "logic": "Zaprosić takes the accusative.",
+    "tutorTip": "Say the whole sentence: Zaprosiłam dobrego kolegę."
+  },
+  {
+    "context": "biernik",
+    "prompt": "Odwiedzamy naszych ___. (We are visiting our parents.)",
+    "target": "rodziców",
+    "logic": "Masculine-personal plural accusative matches genitive.",
+    "tutorTip": "Say the whole sentence: Odwiedzamy naszych rodziców."
+  },
+  {
+    "context": "narzędnik",
+    "prompt": "Interesuję się ___. (I am interested in history.)",
+    "target": "historią",
+    "logic": "Interesować się takes the instrumental.",
+    "tutorTip": "Say the whole sentence: Interesuję się historią."
+  },
+  {
+    "context": "narzędnik",
+    "prompt": "Rozmawiam z ___. (I am talking with my neighbour.)",
+    "target": "sąsiadem",
+    "logic": "Z meaning with takes the instrumental.",
+    "tutorTip": "Say the whole sentence: Rozmawiam z sąsiadem."
+  },
+  {
+    "context": "narzędnik",
+    "prompt": "Jadę do miasta ___. (I am going to town by tram.)",
+    "target": "tramwajem",
+    "logic": "Use instrumental for means of transport.",
+    "tutorTip": "Say the whole sentence: Jadę do miasta tramwajem."
+  },
+  {
+    "context": "narzędnik",
+    "prompt": "Moja siostra jest ___. (My sister is a doctor.)",
+    "target": "lekarką",
+    "logic": "A profession after być uses instrumental.",
+    "tutorTip": "Say the whole sentence: Moja siostra jest lekarką."
+  },
+  {
+    "context": "miejscownik",
+    "prompt": "Mieszkamy w małym ___. (We live in a small town.)",
+    "target": "mieście",
+    "logic": "W for location takes locative.",
+    "tutorTip": "Say the whole sentence: Mieszkamy w małym mieście."
+  },
+  {
+    "context": "miejscownik",
+    "prompt": "Myślę o ___. (I am thinking about the future.)",
+    "target": "przyszłości",
+    "logic": "Myśleć o takes locative.",
+    "tutorTip": "Say the whole sentence: Myślę o przyszłości."
+  },
+  {
+    "context": "miejscownik",
+    "prompt": "Spotkamy się przy ___. (We will meet by the station.)",
+    "target": "dworcu",
+    "logic": "Przy takes locative.",
+    "tutorTip": "Say the whole sentence: Spotkamy się przy dworcu."
+  },
+  {
+    "context": "miejscownik",
+    "prompt": "Po ___ pójdziemy na spacer. (After lunch we will go for a walk.)",
+    "target": "obiedzie",
+    "logic": "Po meaning after takes locative.",
+    "tutorTip": "Say the whole sentence: Po obiedzie pójdziemy na spacer."
+  },
+  {
+    "context": "mianownik",
+    "prompt": "Nowi ___ mieszkają obok. (The new neighbours live next door.)",
+    "target": "sąsiedzi",
+    "logic": "The subject uses nominative.",
+    "tutorTip": "Say the whole sentence: Nowi sąsiedzi mieszkają obok."
+  },
+  {
+    "context": "mianownik",
+    "prompt": "Te dzieci są ___. (These children are tired.)",
+    "target": "zmęczone",
+    "logic": "Dzieci takes non-masculine-personal plural agreement.",
+    "tutorTip": "Say the whole sentence: Te dzieci są zmęczone."
+  },
+  {
+    "context": "wołacz",
+    "prompt": "Panie ___, proszę zaczekać. (Mr Marek, please wait.)",
+    "target": "Marku",
+    "logic": "Use vocative when addressing someone directly.",
+    "tutorTip": "Say the whole sentence: Panie Marku, proszę zaczekać."
+  },
+  {
+    "context": "wołacz",
+    "prompt": "Droga ___, dziękuję za list. (Dear Ania, thank you for the letter.)",
+    "target": "Aniu",
+    "logic": "Ania becomes Aniu in vocative.",
+    "tutorTip": "Say the whole sentence: Droga Aniu, dziękuję za list."
+  },
+  {
+    "context": "Aspect",
+    "prompt": "Wreszcie ___ cały raport. (I finally wrote the whole report.)",
+    "target": "napisałem",
+    "logic": "The completed past action uses perfective.",
+    "tutorTip": "Say the whole sentence: Wreszcie napisałem cały raport."
+  },
+  {
+    "context": "Aspect",
+    "prompt": "Codziennie ___ przed snem. (I read every day before bed.)",
+    "target": "czytam",
+    "logic": "A regular present habit uses imperfective.",
+    "tutorTip": "Say the whole sentence: Codziennie czytam przed snem."
+  },
+  {
+    "context": "Conditional",
+    "prompt": "Gdybym miał czas, ___ na basen. (If I had time, I would go to the pool.)",
+    "target": "poszedłbym",
+    "logic": "Use the conditional for the hypothetical result.",
+    "tutorTip": "Say the whole sentence: Gdybym miał czas, poszedłbym na basen."
+  },
+  {
+    "context": "Comparison",
+    "prompt": "Ten pokój jest ___ niż tamten. (This room is bigger than that one.)",
+    "target": "większy",
+    "logic": "Niż introduces a comparative.",
+    "tutorTip": "Say the whole sentence: Ten pokój jest większy niż tamten."
+  },
+  {
+    "context": "Pronouns",
+    "prompt": "To jest osoba, ___ ufam. (This is a person I trust.)",
+    "target": "której",
+    "logic": "Ufać takes dative.",
+    "tutorTip": "Say the whole sentence: To jest osoba, której ufam."
+  },
+  {
+    "context": "Connectors",
+    "prompt": "Zostałem w domu, ___ byłem chory. (I stayed home because I was ill.)",
+    "target": "ponieważ",
+    "logic": "Ponieważ introduces a reason.",
+    "tutorTip": "Say the whole sentence: Zostałem w domu, ponieważ byłem chory."
+  },
+  {
+    "context": "Connectors",
+    "prompt": "Było zimno, ___ założyłam kurtkę. (It was cold, so I put on a jacket.)",
+    "target": "więc",
+    "logic": "Więc introduces a consequence.",
+    "tutorTip": "Say the whole sentence: Było zimno, więc założyłam kurtkę."
+  },
+  {
+    "context": "Imperative",
+    "prompt": "Proszę ___ na swoją kolej. (Please wait for your turn.)",
+    "target": "poczekać",
+    "logic": "Proszę plus infinitive is a polite instruction.",
+    "tutorTip": "Say the whole sentence: Proszę poczekać na swoją kolej."
+  },
+  {
+    "context": "Agreement",
+    "prompt": "Wczoraj studenci ___ egzamin. (Yesterday the students passed the exam.)",
+    "target": "zdali",
+    "logic": "Masculine-personal plural takes -li.",
+    "tutorTip": "Say the whole sentence: Wczoraj studenci zdali egzamin."
+  },
+  {
+    "context": "Future",
+    "prompt": "Jutro będę ___ w domu. (Tomorrow I will work from home.)",
+    "target": "pracować",
+    "logic": "Będę plus infinitive forms the imperfective future.",
+    "tutorTip": "Say the whole sentence: Jutro będę pracować w domu."
+  },
+  {
+    "context": "Orthography",
+    "prompt": "W ___ tygodniu odwiedzę przyjaciół. (Next week I will visit friends.)",
+    "target": "przyszłym",
+    "logic": "Remember the spelling of przyszły.",
+    "tutorTip": "Say the whole sentence: W przyszłym tygodniu odwiedzę przyjaciół."
+  }
+]);
+  challenges.push(...[{"context": "B1 practice", "prompt": "Dzięki ___ (pomoc) zdążyliśmy na pociąg.", "target": "pomocy", "logic": "Dzięki takes dative.", "tutorTip": "Say the complete sentence: Dzięki pomocy zdążyliśmy na pociąg."}, {"context": "B1 practice", "prompt": "Wbrew ___ (rada) lekarza poszedł do pracy.", "target": "radzie", "logic": "Wbrew takes dative.", "tutorTip": "Say the complete sentence: Wbrew radzie lekarza poszedł do pracy."}, {"context": "B1 practice", "prompt": "Nie mogę znaleźć ___ (klucz, plural).", "target": "kluczy", "logic": "Negated direct object takes genitive.", "tutorTip": "Say the complete sentence: Nie mogę znaleźć kluczy."}, {"context": "B1 practice", "prompt": "Przyglądam się ___ (obraz).", "target": "obrazowi", "logic": "Przyglądać się takes dative.", "tutorTip": "Say the complete sentence: Przyglądam się obrazowi."}, {"context": "B1 practice", "prompt": "Zależy mi na ___ (spokój).", "target": "spokoju", "logic": "Zależeć na takes locative.", "tutorTip": "Say the complete sentence: Zależy mi na spokoju."}, {"context": "B1 practice", "prompt": "Rozmawiamy o ___ (podróż, plural).", "target": "podróżach", "logic": "O takes locative here.", "tutorTip": "Say the complete sentence: Rozmawiamy o podróżach."}, {"context": "B1 practice", "prompt": "Wracam z ___ (biblioteka).", "target": "biblioteki", "logic": "Z meaning from takes genitive.", "tutorTip": "Say the complete sentence: Wracam z biblioteki."}, {"context": "B1 practice", "prompt": "Idę z ___ (siostra).", "target": "siostrą", "logic": "Z meaning with takes instrumental.", "tutorTip": "Say the complete sentence: Idę z siostrą."}, {"context": "B1 practice", "prompt": "Położyłem telefon na ___ (stół).", "target": "stół", "logic": "Na with destination takes accusative.", "tutorTip": "Say the complete sentence: Położyłem telefon na stół."}, {"context": "B1 practice", "prompt": "Telefon leży na ___ (stół).", "target": "stole", "logic": "Na with location takes locative.", "tutorTip": "Say the complete sentence: Telefon leży na stole."}, {"context": "B1 practice", "prompt": "Nie znam ___ (ten człowiek).", "target": "tego człowieka", "logic": "Negation takes genitive here.", "tutorTip": "Say the complete sentence: Nie znam tego człowieka."}, {"context": "B1 practice", "prompt": "Widzę ___ (nowy student).", "target": "nowego studenta", "logic": "Masculine animate accusative matches genitive.", "tutorTip": "Say the complete sentence: Widzę nowego studenta."}, {"context": "B1 practice", "prompt": "Wszyscy ___ (student) przyszli punktualnie.", "target": "studenci", "logic": "Masculine personal nominative plural.", "tutorTip": "Say the complete sentence: Wszyscy studenci przyszli punktualnie."}, {"context": "B1 practice", "prompt": "Dwie ___ (kobieta) czekają na autobus.", "target": "kobiety", "logic": "Dwie takes nominative plural here.", "tutorTip": "Say the complete sentence: Dwie kobiety czekają na autobus."}, {"context": "B1 practice", "prompt": "Pięć ___ (osoba) zapisało się na kurs.", "target": "osób", "logic": "Pięć takes genitive plural here.", "tutorTip": "Say the complete sentence: Pięć osób zapisało się na kurs."}, {"context": "B1 practice", "prompt": "Rozmawiałam z pięcioma ___ (osoba).", "target": "osobami", "logic": "Z meaning with takes instrumental.", "tutorTip": "Say the complete sentence: Rozmawiałam z pięcioma osobami."}, {"context": "B1 practice", "prompt": "To jest ___ (dobry, comparative) rozwiązanie niż poprzednie.", "target": "lepsze", "logic": "Lepsze agrees with neuter rozwiązanie.", "tutorTip": "Say the complete sentence: To jest lepsze rozwiązanie niż poprzednie."}, {"context": "B1 practice", "prompt": "Ania biega ___ (szybko, comparative) niż ja.", "target": "szybciej", "logic": "Compare actions with an adverb.", "tutorTip": "Say the complete sentence: Ania biega szybciej niż ja."}, {"context": "B1 practice", "prompt": "Gdybym miała czas, ___ (pójść, conditional) do kina.", "target": "poszłabym", "logic": "Gdybym pairs with conditional.", "tutorTip": "Say the complete sentence: Gdybym miała czas, poszłabym do kina."}, {"context": "B1 practice", "prompt": "Proszę ___ (otworzyć) okno.", "target": "otworzyć", "logic": "Proszę plus infinitive is a polite instruction.", "tutorTip": "Say the complete sentence: Proszę otworzyć okno."}, {"context": "B1 practice", "prompt": "Nie ___ (zapomnieć, imperative, ty) o spotkaniu!", "target": "zapomnij", "logic": "Zapomnij is the imperative.", "tutorTip": "Say the complete sentence: Nie zapomnij o spotkaniu!"}, {"context": "B1 practice", "prompt": "To jest książka, ___ (który) dostałam od mamy.", "target": "którą", "logic": "The relative pronoun is accusative here.", "tutorTip": "Say the complete sentence: To jest książka, którą dostałam od mamy."}, {"context": "B1 practice", "prompt": "To są ludzie, ___ (który) mi pomogli.", "target": "którzy", "logic": "Masculine personal nominative plural.", "tutorTip": "Say the complete sentence: To są ludzie, którzy mi pomogli."}, {"context": "B1 practice", "prompt": "Wczoraj ___ (napisać, ja, feminine) cały list.", "target": "napisałam", "logic": "Perfective past emphasizes completion.", "tutorTip": "Say the complete sentence: Wczoraj napisałam cały list."}]);
   const current = challenges[currentLevel] || challenges[0];
   const polishChars = ["ą", "ć", "ę", "ł", "ń", "ó", "ś", "ź", "ż"];
   const verifyAnswer = useCallback(() => {

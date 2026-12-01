@@ -46,7 +46,7 @@ test('future reviews cannot be advanced early or counted twice',()=>{
  assert.equal(p.daily[dayKey(new Date(now))].length,2);
 });
 test('mission curriculum uses unique IDs and valid answer sets',()=>{
- assert.equal(missions.length,12);
+ assert.ok(missions.length>=90);
  assert.equal(new Set(missions.map(m=>m.id)).size,missions.length);
- for(const m of missions){assert.equal(m.tasks.length,3);for(const t of m.tasks){assert.ok(t.answers.length);assert.ok(t.hint);assert.ok(t.why);}}
+ for(const [i,m] of missions.entries()){assert.ok(m.tasks.length>=1);if(i<12)assert.equal(m.tasks.length,3);for(const t of m.tasks){assert.ok(t.answers.length);assert.ok(t.hint);assert.ok(t.why);}}
 });

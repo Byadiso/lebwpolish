@@ -185,7 +185,7 @@ export default function DailyJourney() {
                 const next = e.target.checked ? [...current, i] : current.filter(n => n !== i);
                 setChecks(next);
                 setSaved(saveLocal('lebw.b1.reflection', next));
-              }} /><span><IconText>{c}</IconText></span></label>)}</div></section><aside className="journey-note"><b>Turn practice into exam preparation.</b><p>The twelve missions introduce everyday patterns. Add full-length timed papers, authentic listening, and teacher feedback on speaking and writing.</p><a href="https://certyfikatpolski.pl/o-egzaminie/zbiory-zadan/" target="_blank" rel="noreferrer"><IconText>Get official sample tasks [icon:sparkles]</IconText></a></aside></>}
+              }} /><span><IconText>{c}</IconText></span></label>)}</div></section><aside className="journey-note"><b>Turn practice into exam preparation.</b><p>The missions introduce everyday patterns. Add full-length timed papers, authentic listening, and teacher feedback on speaking and writing.</p><a href="https://certyfikatpolski.pl/o-egzaminie/zbiory-zadan/" target="_blank" rel="noreferrer"><IconText>Get official sample tasks [icon:sparkles]</IconText></a></aside></>}
   <footer className="journey-footer"><AccountSaveStatus /> <Link to="/explore">Explore all LEBWPOLISH activities <AppIcon name="arrow" /></Link></footer>
  </div></main>;
 }

@@ -1159,3 +1159,127 @@ export const missions = [
     ]
   }
 ];
+missions.push(...[
+  {
+    "id": "deep-scenario-0",
+    "title": "Family · real-life Polish",
+    "context": "Proszę opowiedzieć o osobie, która jest dla Pana/Pani ważna. Jak spędzacie razem czas?",
+    "difficulty": "B1",
+    "objectives": [
+      {
+        "id": "obj_1",
+        "label": "Practise this model opening: Bardzo ważna jest dla mnie moja siostra",
+        "correct": "Bardzo ważna jest dla mnie moja siostra",
+        "hint": "Say the complete opening aloud before typing it.",
+        "caseFocus": "Communication"
+      }
+    ]
+  },
+  {
+    "id": "deep-scenario-1",
+    "title": "Work · real-life Polish",
+    "context": "Proszę opisać swoją wymarzoną pracę i wyjaśnić, dlaczego byłaby odpowiednia.",
+    "difficulty": "B1",
+    "objectives": [
+      {
+        "id": "obj_1",
+        "label": "Practise this model opening: Chciałabym pracować w małym zespole, ponieważ lubię kontakt z ludźmi",
+        "correct": "Chciałabym pracować w małym zespole, ponieważ lubię kontakt z ludźmi",
+        "hint": "Say the complete opening aloud before typing it.",
+        "caseFocus": "Communication"
+      }
+    ]
+  },
+  {
+    "id": "deep-scenario-2",
+    "title": "Health · real-life Polish",
+    "context": "Proszę doradzić znajomemu, który chce prowadzić zdrowszy tryb życia.",
+    "difficulty": "B1",
+    "objectives": [
+      {
+        "id": "obj_1",
+        "label": "Practise this model opening: Na twoim miejscu zacząłbym od krótkich spacerów",
+        "correct": "Na twoim miejscu zacząłbym od krótkich spacerów",
+        "hint": "Say the complete opening aloud before typing it.",
+        "caseFocus": "Communication"
+      }
+    ]
+  },
+  {
+    "id": "deep-scenario-3",
+    "title": "Travel · real-life Polish",
+    "context": "Proszę porównać podróż pociągiem i samochodem.",
+    "difficulty": "B1",
+    "objectives": [
+      {
+        "id": "obj_1",
+        "label": "Practise this model opening: Pociąg jest wygodny, ponieważ można podczas podróży czytać lub odpoczywać",
+        "correct": "Pociąg jest wygodny, ponieważ można podczas podróży czytać lub odpoczywać",
+        "hint": "Say the complete opening aloud before typing it.",
+        "caseFocus": "Communication"
+      }
+    ]
+  },
+  {
+    "id": "deep-scenario-4",
+    "title": "Education · real-life Polish",
+    "context": "Proszę opowiedzieć o trudności w nauce języka i sposobie jej rozwiązania.",
+    "difficulty": "B1",
+    "objectives": [
+      {
+        "id": "obj_1",
+        "label": "Practise this model opening: Na początku trudno mi było rozumieć szybkie rozmowy",
+        "correct": "Na początku trudno mi było rozumieć szybkie rozmowy",
+        "hint": "Say the complete opening aloud before typing it.",
+        "caseFocus": "Communication"
+      }
+    ]
+  },
+  {
+    "id": "deep-scenario-5",
+    "title": "Environment · real-life Polish",
+    "context": "Co można zrobić, aby w mieście żyło się lepiej?",
+    "difficulty": "B1",
+    "objectives": [
+      {
+        "id": "obj_1",
+        "label": "Practise this model opening: Moim zdaniem warto sadzić więcej drzew i rozwijać komunikację miejską",
+        "correct": "Moim zdaniem warto sadzić więcej drzew i rozwijać komunikację miejską",
+        "hint": "Say the complete opening aloud before typing it.",
+        "caseFocus": "Communication"
+      }
+    ]
+  },
+  {
+    "id": "deep-scenario-6",
+    "title": "Services · real-life Polish",
+    "context": "W sklepie kupił Pan/Pani uszkodzony produkt. Proszę porozmawiać ze sprzedawcą.",
+    "difficulty": "B1",
+    "objectives": [
+      {
+        "id": "obj_1",
+        "label": "Practise this model opening: Dzień dobry, wczoraj kupiłam tutaj lampę, ale niestety nie działa",
+        "correct": "Dzień dobry, wczoraj kupiłam tutaj lampę, ale niestety nie działa",
+        "hint": "Say the complete opening aloud before typing it.",
+        "caseFocus": "Communication"
+      }
+    ]
+  },
+  {
+    "id": "deep-scenario-7",
+    "title": "Housing · real-life Polish",
+    "context": "Proszę opisać mieszkanie, w którym chciałby Pan/Pani mieszkać.",
+    "difficulty": "B1",
+    "objectives": [
+      {
+        "id": "obj_1",
+        "label": "Practise this model opening: Chciałbym mieszkać w jasnym mieszkaniu z balkonem",
+        "correct": "Chciałbym mieszkać w jasnym mieszkaniu z balkonem",
+        "hint": "Say the complete opening aloud before typing it.",
+        "caseFocus": "Communication"
+      }
+    ]
+  }
+]);
+
+missions.push(...[{"id": "final-oral-0", "title": "W bibliotece", "context": "Chcesz wypożyczyć książkę, ale nie masz karty.", "difficulty": "B1", "objectives": [{"id": "obj_1", "label": "Practise: Jak mogę założyć kartę biblioteczną?", "correct": "Jak mogę założyć kartę biblioteczną", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}, {"id": "obj_2", "label": "Practise: Czy potrzebuję dokumentu tożsamości?", "correct": "Czy potrzebuję dokumentu tożsamości", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}, {"id": "obj_3", "label": "Practise: Czy mogę wypożyczyć książkę jeszcze dzisiaj?", "correct": "Czy mogę wypożyczyć książkę jeszcze dzisiaj", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}]}, {"id": "final-oral-1", "title": "Na kursie", "context": "Nie możesz przyjść na zajęcia.", "difficulty": "B1", "objectives": [{"id": "obj_1", "label": "Practise: Niestety nie mogę przyjść na jutrzejsze zajęcia.", "correct": "Niestety nie mogę przyjść na jutrzejsze zajęcia", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}, {"id": "obj_2", "label": "Practise: Czy mogę odrobić je w innym terminie?", "correct": "Czy mogę odrobić je w innym terminie", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}, {"id": "obj_3", "label": "Practise: Dziękuję za pomoc.", "correct": "Dziękuję za pomoc", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}]}, {"id": "final-oral-2", "title": "U sąsiada", "context": "Hałas przeszkadza ci w odpoczynku.", "difficulty": "B1", "objectives": [{"id": "obj_1", "label": "Practise: Przepraszam, czy można trochę ściszyć muzykę?", "correct": "Przepraszam, czy można trochę ściszyć muzykę", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}, {"id": "obj_2", "label": "Practise: Jutro wcześnie wstaję do pracy.", "correct": "Jutro wcześnie wstaję do pracy", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}, {"id": "obj_3", "label": "Practise: Dziękuję za zrozumienie.", "correct": "Dziękuję za zrozumienie", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}]}, {"id": "final-oral-3", "title": "W hotelu", "context": "W pokoju nie działa prysznic.", "difficulty": "B1", "objectives": [{"id": "obj_1", "label": "Practise: Dzień dobry, mam problem z prysznicem w pokoju.", "correct": "Dzień dobry, mam problem z prysznicem w pokoju", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}, {"id": "obj_2", "label": "Practise: Czy ktoś może go sprawdzić?", "correct": "Czy ktoś może go sprawdzić", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}, {"id": "obj_3", "label": "Practise: Jeśli naprawa potrwa długo, czy mogę zmienić pokój?", "correct": "Jeśli naprawa potrwa długo, czy mogę zmienić pokój", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}]}, {"id": "final-oral-4", "title": "Na dworcu", "context": "Pociąg został odwołany.", "difficulty": "B1", "objectives": [{"id": "obj_1", "label": "Practise: Czy mogę pojechać następnym pociągiem na tym bilecie?", "correct": "Czy mogę pojechać następnym pociągiem na tym bilecie", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}, {"id": "obj_2", "label": "Practise: O której odjeżdża kolejny pociąg?", "correct": "O której odjeżdża kolejny pociąg", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}, {"id": "obj_3", "label": "Practise: Z którego peronu odjedzie?", "correct": "Z którego peronu odjedzie", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}]}, {"id": "final-oral-5", "title": "W pracy", "context": "Chcesz zmienić godziny pracy.", "difficulty": "B1", "objectives": [{"id": "obj_1", "label": "Practise: Czy moglibyśmy porozmawiać o moim grafiku?", "correct": "Czy moglibyśmy porozmawiać o moim grafiku", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}, {"id": "obj_2", "label": "Practise: W środę mam ważną wizytę.", "correct": "W środę mam ważną wizytę", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}, {"id": "obj_3", "label": "Practise: Mogę odpracować te godziny w czwartek.", "correct": "Mogę odpracować te godziny w czwartek", "hint": "Say the phrase aloud.", "caseFocus": "Communication"}]}]);

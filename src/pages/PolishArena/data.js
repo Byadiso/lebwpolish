@@ -521,3 +521,230 @@ export const STORY_PARTS = [
     ],
   },
 ];
+
+export const VALID_SLOT_SENTENCES = [
+  [
+    {
+      "pl": "Ja",
+      "en": "I"
+    },
+    {
+      "pl": "szukam",
+      "en": "am looking for"
+    },
+    {
+      "pl": "nowej pracy",
+      "en": "a new job"
+    }
+  ],
+  [
+    {
+      "pl": "Moja mama",
+      "en": "My mum"
+    },
+    {
+      "pl": "interesuje się",
+      "en": "is interested in"
+    },
+    {
+      "pl": "historią",
+      "en": "history"
+    }
+  ],
+  [
+    {
+      "pl": "Lekarz",
+      "en": "The doctor"
+    },
+    {
+      "pl": "rozmawia z",
+      "en": "is talking with"
+    },
+    {
+      "pl": "pacjentem",
+      "en": "a patient"
+    }
+  ],
+  [
+    {
+      "pl": "Mój sąsiad",
+      "en": "My neighbour"
+    },
+    {
+      "pl": "czeka na",
+      "en": "is waiting for"
+    },
+    {
+      "pl": "autobus",
+      "en": "the bus"
+    }
+  ],
+  [
+    {
+      "pl": "Moja koleżanka",
+      "en": "My friend"
+    },
+    {
+      "pl": "tęskni za",
+      "en": "misses"
+    },
+    {
+      "pl": "rodziną",
+      "en": "her family"
+    }
+  ],
+  [
+    {
+      "pl": "Kasjerka",
+      "en": "The cashier"
+    },
+    {
+      "pl": "prosi o",
+      "en": "is asking for"
+    },
+    {
+      "pl": "paragon",
+      "en": "the receipt"
+    }
+  ],
+  [
+    {
+      "pl": "Właścicielka mieszkania",
+      "en": "The landlady"
+    },
+    {
+      "pl": "dba o",
+      "en": "takes care of"
+    },
+    {
+      "pl": "mieszkanie",
+      "en": "the flat"
+    }
+  ],
+  [
+    {
+      "pl": "Wszyscy w kolejce",
+      "en": "Everyone in the queue"
+    },
+    {
+      "pl": "czekają na",
+      "en": "are waiting for"
+    },
+    {
+      "pl": "otwarcie sklepu",
+      "en": "the shop to open"
+    }
+  ],
+  [
+    {
+      "pl": "Mój pies",
+      "en": "My dog"
+    },
+    {
+      "pl": "boi się",
+      "en": "is afraid of"
+    },
+    {
+      "pl": "burzy",
+      "en": "storms"
+    }
+  ],
+  [
+    {
+      "pl": "Ja",
+      "en": "I"
+    },
+    {
+      "pl": "korzystam z",
+      "en": "use"
+    },
+    {
+      "pl": "komunikacji miejskiej",
+      "en": "public transport"
+    }
+  ],
+  [
+    {
+      "pl": "Moja mama",
+      "en": "My mum"
+    },
+    {
+      "pl": "zapomniała o",
+      "en": "forgot about"
+    },
+    {
+      "pl": "spotkaniu",
+      "en": "the meeting"
+    }
+  ],
+  [
+    {
+      "pl": "Mój sąsiad",
+      "en": "My neighbour"
+    },
+    {
+      "pl": "przyzwyczaił się do",
+      "en": "got used to"
+    },
+    {
+      "pl": "hałasu",
+      "en": "the noise"
+    }
+  ],
+  [
+    {
+      "pl": "Lekarz",
+      "en": "The doctor"
+    },
+    {
+      "pl": "pomaga",
+      "en": "helps"
+    },
+    {
+      "pl": "pacjentom",
+      "en": "patients"
+    }
+  ],
+  [
+    {
+      "pl": "Ja",
+      "en": "I"
+    },
+    {
+      "pl": "potrzebuję",
+      "en": "need"
+    },
+    {
+      "pl": "pomocy",
+      "en": "help"
+    }
+  ],
+  [
+    {
+      "pl": "Moja koleżanka",
+      "en": "My friend"
+    },
+    {
+      "pl": "myśli o",
+      "en": "is thinking about"
+    },
+    {
+      "pl": "przyszłości",
+      "en": "the future"
+    }
+  ],
+  [
+    {
+      "pl": "Kasjerka",
+      "en": "The cashier"
+    },
+    {
+      "pl": "dziękuje za",
+      "en": "thanks customers for"
+    },
+    {
+      "pl": "zakupy",
+      "en": "shopping"
+    }
+  ]
+];
