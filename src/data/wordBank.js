@@ -1,18 +1,18 @@
 export const words = [
-  {
-    "id": "18518-0",
-    "pl": "i",
-    "en": "and",
-    "category": "Connectors",
-    "source": "18518.png"
-  },
-  {
-    "id": "18518-1",
-    "pl": "a",
-    "en": "and / but",
-    "category": "Connectors",
-    "source": "18518.png"
-  },
+  // {
+  //   "id": "18518-0",
+  //   "pl": "i",
+  //   "en": "and",
+  //   "category": "Connectors",
+  //   "source": "18518.png"
+  // },
+  // {
+  //   "id": "18518-1",
+  //   "pl": "a",
+  //   "en": "and / but",
+  //   "category": "Connectors",
+  //   "source": "18518.png"
+  // },
   {
     "id": "18518-2",
     "pl": "ale",
